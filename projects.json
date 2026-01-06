@@ -1,0 +1,47 @@
+[
+  {
+    "category": "soc",
+    "title": "Incident Response Automation",
+    "tech": "Splunk, SIEM, Log Analysis",
+    "icon": "https://cdn-icons-png.flaticon.com/512/3064/3064197.png",
+    "summary": "Automated incident detection and response using SIEM correlation rules to reduce response time.",
+    "github": "https://github.com/yourusername/incident-response",
+    "report": "https://drive.google.com/file/d/REPORT_ID/view"
+  },
+  {
+    "category": "soc",
+    "title": "Network Traffic Analysis",
+    "tech": "Wireshark, TCP/IP",
+    "icon": "https://cdn-icons-png.flaticon.com/512/2703/2703914.png",
+    "summary": "Analysed suspicious traffic patterns to identify malicious activity in enterprise networks.",
+    "github": "https://github.com/yourusername/network-analysis",
+    "report": "#"
+  },
+  {
+    "category": "pentest",
+    "title": "Vulnerability Assessment",
+    "tech": "Nmap, Nessus, Metasploit",
+    "icon": "https://cdn-icons-png.flaticon.com/512/2889/2889676.png",
+    "summary": "Performed vulnerability scanning and exploitation to identify critical security flaws.",
+    "github": "https://github.com/yourusername/vulnerability-assessment",
+    "report": "#"
+  },
+  {
+    "category": "osint",
+    "title": "OSINT Profiling Tool",
+    "tech": "Maltego, WHOIS, Shodan",
+    "icon": "https://cdn-icons-png.flaticon.com/512/2991/2991148.png",
+    "summary": "Collected and analysed open-source intelligence to profile individuals using public data.",
+    "github": "https://github.com/yourusername/osint-tool",
+    "report": "#"
+  },
+  {
+    "category": "tools",
+    "title": "Security Automation Tool",
+    "tech": "Python, Bash, Linux",
+    "icon": "https://cdn-icons-png.flaticon.com/512/4712/4712109.png",
+    "summary": "Built automation scripts to simplify repetitive security operations.",
+    "github": "https://github.com/yourusername/security-automation",
+    "report": "#"
+  }
+]

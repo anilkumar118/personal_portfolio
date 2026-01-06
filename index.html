@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords" content="Anil Kumar, portfolio, Anil Kumar, full stack dev, personal portfolio lifecodes, portfolio design, portfolio website, personal portfolio" />
+    <meta name="description" content="Welcome to Anil Kumar's Portfolio. Full-Stack Web Developer and Android App Developer" />
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" integrity="sha512-iBBXm8fW90+nuLcSKlbmrPcLa0OT92xO1BIsZ+ywDWZCvqsWgccV3gFoRBv0z+8dLJgyAHIhR35VZc2oM/gI1w==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- Favicon -->
+    <link id='favicon' rel="shortcut icon" href="./assets/images/ic.png" type="image/x-png">
+    <title>Portfolio | Anil Kumar</title>
+</head>
+<body oncontextmenu="return false">
+
+<!-- pre loader -->
+<!-- <div class="loader-container">
+  <img draggable="false" src="./assets/images/preloader.gif" alt="">
+</div> -->
+
+<!-- navbar starts -->
+<header>
+        <a href="/" class="logo">
+        <img src="./assets/images/logo.png" alt="Anil Kumar Logo">
+        <span>Anil Kumar</span>
+    </a>
+        <div id="menu" class="fas fa-bars"></div>
+        <nav class="navbar">
+            <ul>
+            <li><a class="active" href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+</header>
+<!-- navbar ends -->
+
+
+<!-- hero section starts -->
+<section class="home" id="home">
+    <div id="particles-js"></div>
+
+    <div class="content">
+    <h2>Hi There,<br/> I'm Anil Kumar <span>Nenavath</span></h2>
+    <p>I'm a student who is passionate in <span class="typing-text"></span></p>
+    <a href="#about" class="btn"><span>About Me</span>
+      <i class="fas fa-arrow-circle-down"></i>
+    </a>
+    <div class="socials">
+        <ul class="social-icons">
+          <li><a class="linkedin" aria-label="LinkedIn" href="https://www.linkedin.com/in/anil-kumar-n-316692233/" target="_blank"><i class="fab fa-linkedin"></i></a></li> 
+          <li><a class="github" aria-label="GitHub" href="https://github.com/anilkumar118" target="_blank"><i class="fab fa-github"></i></a></li>
+          <li><a class="twitter" aria-label="Twitter" href="https://x.com/NenavathAnilKu8" target="_blank"><i class="fab fa-twitter"></i></a></li>
+          <li><a class="instagram" aria-label="Instagram" href="https://www.instagram.com/anilkumar__016/"><i class="fab fa-instagram" target="_blank"></i></a></li>
+          
+        </ul>
+      </div>
+    </div>
+<div class="image">
+    <img draggable="false" class="tilt" src="./assets/images/Photography.jpeg" alt="">
+</div>
+</section>
+<!-- hero section ends -->
+
+
+<!-- about section starts -->
+<section class="about" id="about">
+    <h2 class="heading"><i class="fas fa-user-alt"></i> About <span>Me</span></h2>
+    
+    <div class="row">
+
+    <div class="image">
+        <img draggable="false" class="tilt" src="./assets/images/anil mine.png" alt="">
+    </div>
+    <div class="content">
+        <h3>I'm Anil Kumar</h3>
+        <span class="tag">Cyber Security Enthusiasts</span>
+        
+        <p>I am a Cybersecurity Enthusiast deeply interested in understanding cybersecurity concepts, 
+          identifying vulnerabilities, and strengthening digital systems against evolving threats.
+           I have hands-on experience in Incident Response, SOC operations, and Cybersecurity, 
+           which has strengthened my practical understanding of real-world security challenges. 
+           I am continuously learning about network security, ethical hacking, and cyber defense 
+           techniques, while improving my skills through hands-on practice and real-world exposure. 
+           I strongly believe in continuous learning and staying updated with the evolving cybersecurity 
+           landscape, and I am highly motivated to build a strong and impactful career in the field of cybersecurity.. </p>
+        
+        <div class="box-container">
+            <!-- <div class="box">
+              <p><span> age: </span> 21</p>
+              <p><span> phone : </span> +91 8008423720</p>
+            </div> -->
+            <div class="box">
+              <p><span> email : </span> nenavathanilkumar8@gmail.com</p>
+              <p><span> place : </span> Gandhinagar, Gujarat , India - 382421</p>
+            </div>
+        </div>
+        
+        <div class="resumebtn">
+            <a href="https://drive.google.com/file/d/1Rw9VTncXkLK8FWYS0KGc3S_RyKerxCrt/view?usp=drive_link" target="_blank" class="btn"><span>Resume</span>
+                <i class="fas fa-chevron-right"></i>
+            </a>
+        </div>
+
+    </div>
+    </div>
+</section>
+<!-- about section ends -->
+
+<!-- skills section starts -->
+<section class="skills" id="skills">
+  <h2 class="skills-title">My Skills</h2>
+
+  <!-- Tabs -->
+  <div class="skill-tabs">
+    <button class="tab-btn active" onclick="showSkills('core', this)">Core Skills</button>
+    <button class="tab-btn" onclick="showSkills('tools', this)">Tools</button>
+    <button class="tab-btn" onclick="showSkills('security', this)">Security & Analysis</button>
+    <button class="tab-btn" onclick="showSkills('systems', this)">Operating Systems</button>
+    
+  </div>
+
+  <!-- Skills Grid -->
+  <div class="skills-grid">
+
+    <!-- Core Skills -->
+    <div class="skills-group active" id="core">
+      <div class="skill-card"><img src="https://img.icons8.com/color/96/python--v1.png"><p>Python</p></div>
+      <div class="skill-card"><img src="https://img.icons8.com/color/96/c-programming.png"><p>C</p></div>
+      <div class="skill-card"><img src="https://img.icons8.com/color/96/c-plus-plus-logo.png"><p>C++</p></div>
+      <div class="skill-card"><img src="https://img.icons8.com/color/96/java-coffee-cup-logo.png"><p>Java</p></div>
+      <div class="skill-card"><img src="https://img.icons8.com/color/96/html-5.png"><p>HTML</p></div>
+      <div class="skill-card"><img src="https://img.icons8.com/color/96/css3.png"><p>CSS</p></div>
+      <div class="skill-card"><img src="https://img.icons8.com/color/96/javascript--v1.png"><p>JavaScript</p></div>
+    </div>
+
+<!-- Tools -->
+    <div class="skills-group" id="tools">
+      <div class="skill-card"><img src="https://img.icons8.com/fluency/96/jupyter.png"><p>Jupyter</p></div>
+      <div class="skill-card"><img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png"><p>MATLAB</p></div>
+      <div class="skill-card"><img src="https://img.icons8.com/color/96/artificial-intelligence.png"><p>Orange</p></div>
+      <div class="skill-card"><img src="https://img.icons8.com/color/96/mysql-logo.png"><p>MySQL</p></div>
+      <div class="skill-card"><img src="https://img.icons8.com/color/96/mongodb.png"><p>MongoDB</p></div>
+      <div class="skill-card"><img src="https://img.icons8.com/fluency/96/database.png"><p>NoSQL</p></div>
+      <div class="skill-card"><img src="./assets/images/Scilab_20089.png"><p>Scilab</p></div>
+    </div>
+    <!-- Security & Analysis -->
+    <div class="skills-group" id="security">
+      <div class="skill-card"><img src="https://img.icons8.com/color/96/splunk.png"><p>Splunk (SIEM)</p></div>
+      <div class="skill-card"><img src="./assets/images/Burpsuite-logo.jpg"><p>Burp Suite</p></div>
+      <div class="skill-card"><img src="https://upload.wikimedia.org/wikipedia/commons/d/df/Wireshark_icon.svg"><p>Wireshark></p></div>
+      <div class="skill-card"><img src="https://img.icons8.com/color/96/database.png"><p>SQL Injection</p></div>
+      <div class="skill-card"><img src="https://img.icons8.com/color/96/power-bi.png"><p>Power BI</p></div>
+      <div class="skill-card"><img src="./assets/images/nmap.jpeg"><p>Nmap</p></div>
+      <div class="skill-card"><img src="./assets/images/nessus.jpg"><p>Nessus</p></div>
+    </div>
+
+    <!-- Operating Systems -->
+    <div class="skills-group" id="systems">
+      <div class="skill-card"><img src="https://img.icons8.com/color/96/linux.png"><p>Linux</p></div>
+      <div class="skill-card"><img src="https://img.icons8.com/color/96/windows-10.png"><p>Windows</p></div>
+      
+    </div>
+
+    
+
+  </div>
+</section>
+<!-- skills section ends -->
+
+
+<!-- education section starts -->
+<section class="education" id="education">
+
+  <h1 class="heading"><i class="fas fa-graduation-cap"></i> My <span>Education</span></h1>
+
+
+  <!-- Education Section -->
+<section class="education" id="education">
+  <div class="education-timeline">
+
+    <!-- University -->
+    <div class="edu-item">
+      <span class="edu-line"></span>
+      <span class="edu-dot"></span>
+
+      <div class="edu-content">
+        <span class="edu-year">2025 – 2027</span>
+        <h3>National Forensic Sciences University</h3>
+        <p class="edu-degree">
+          Master of Technology in AI & Data Science with Specialization 
+          <span>(Cyber Security)</span>
+        </p>
+        <p class="edu-meta"> Gandhinagar, Gujarat, India</p>
+        <p class="edu-score">CGPA: <strong></strong></p>
+      </div>
+    </div>
+
+    <!-- University -->
+    <div class="edu-item">
+      <span class="edu-line"></span>
+      <span class="edu-dot"></span>
+
+      <div class="edu-content">
+        <span class="edu-year">2021 – 2025</span>
+        <h3>Rashtriya Raksha University</h3>
+        <p class="edu-degree">
+          Bachelor of Technology in Computer Science & Engineering With Specialization 
+          <span>(Cyber Security)</span>
+        </p>
+        <p class="edu-meta">Lavad,Gujarat,India</p>
+        <p class="edu-score">CGPA: <strong>7.2</strong></p>
+      </div>
+    </div>
+
+    <!-- Intermediate -->
+    <div class="edu-item">
+      <span class="edu-line"></span>
+      <span class="edu-dot"></span>
+
+      <div class="edu-content">
+        <span class="edu-year">2019 – 2021</span>
+        <h3>Telangana Tribal Welfare Residential Junior College</h3>
+        <p class="edu-degree">Intermediate / 12th</p>
+        <p class="edu-meta">Jinnaram, Sangareddy, Telangana</p>
+        <p class="edu-score">Percentage: <strong>90%</strong></p>
+      </div>
+    </div>
+
+    <!-- School -->
+    <div class="edu-item">
+      <span class="edu-line"></span>
+      <span class="edu-dot"></span>
+
+      <div class="edu-content">
+        <span class="edu-year">2015 – 2019</span>
+        <h3>Telangana State Model School</h3>
+        <p class="edu-degree">SSC – 10</p>
+        <p class="edu-meta">Chegunta, Medak, Telangana</p>
+        <p class="edu-score">GPA: <strong>9.3</strong></p>
+      </div>
+    </div>
+
+  </div>
+</section>
+<!-- Education Section End -->
+
+<!-- Projects Section -->
+<section class="projects" id="projects">
+  <h2 class="heading">
+    <i class="fas fa-laptop-code"></i> My <span>Projects</span>
+  </h2>
+
+  <!-- Tabs -->
+  <div class="project-tabs">
+  <button class="project-tab active" data-filter="soc">SOC & IR</button>
+  <button class="project-tab" data-filter="pentest">Penetration Testing</button>
+  <button class="project-tab" data-filter="osint">OSINT</button>
+  <button class="project-tab" data-filter="tools">Tools</button>
+</div>
+
+  <!-- Projects Grid -->
+  <div class="projects-grid">
+
+    <!-- SOC PROJECT 1 -->
+    <div class="project-card" data-category="soc">
+      <img src="https://cdn-icons-png.flaticon.com/512/3064/3064197.png">
+      <h3>Incident Response Automation</h3>
+      <p class="tech">Splunk, SIEM, Log Analysis</p>
+
+      <div class="project-hover">
+        <p>
+          Automated incident detection using SIEM correlation rules,
+          reducing response time and manual analysis.
+        </p>
+        <div class="project-links">
+          <a href="#" target="_blank">GitHub</a>
+          <a href="#" target="_blank">Report</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- SOC PROJECT 2 -->
+    <div class="project-card" data-category="soc">
+      <img src="https://cdn-icons-png.flaticon.com/512/2703/2703914.png">
+      <h3>Network Traffic Analysis</h3>
+      <p class="tech">Wireshark, TCP/IP</p>
+
+      <div class="project-hover">
+        <p>
+          Analysed suspicious traffic patterns and identified malicious
+          connections using packet inspection.
+        </p>
+        <div class="project-links">
+          <a href="#">GitHub</a>
+          <a href="#">Report</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- PENTEST -->
+    <div class="project-card" data-category="pentest">
+      <img src="https://cdn-icons-png.flaticon.com/512/2889/2889676.png">
+      <h3>Vulnerability Assessment</h3>
+      <p class="tech">Nmap, Nessus, Metasploit</p>
+
+      <div class="project-hover">
+        <p>
+          Performed vulnerability scanning and exploitation to identify
+          high-risk security flaws.
+        </p>
+        <div class="project-links">
+          <a href="#">GitHub</a>
+          <a href="#">Report</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- OSINT -->
+    <div class="project-card" data-category="osint">
+      <img src="https://cdn-icons-png.flaticon.com/512/2991/2991148.png">
+      <h3>OSINT Profiling Tool</h3>
+      <p class="tech">Maltego, WHOIS, Shodan</p>
+
+      <div class="project-hover">
+        <p>
+          Built OSINT profiles using publicly available digital footprints
+          and intelligence sources.
+        </p>
+        <div class="project-links">
+          <a href="#">GitHub</a>
+          <a href="#">Report</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- TOOLS -->
+    <div class="project-card" data-category="tools">
+      <img src="https://cdn-icons-png.flaticon.com/512/4712/4712109.png">
+      <h3>Security Automation Tool</h3>
+      <p class="tech">Python, Bash, Linux</p>
+
+      <div class="project-hover">
+        <p>
+          Automated security tasks such as log parsing and alerting
+          using Python scripts.
+        </p>
+        <div class="project-links">
+          <a href="#">GitHub</a>
+          <a href="#">Docs</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- View All Button -->
+  <div class="projects-action">
+    <button id="viewAllBtn" onclick="toggleView()">View All</button>
+  </div>
+</section>
+
+
+<!-- EXPERIENCE SECTION START -->
+<section class="experience" id="experience">
+
+  <h2 class="heading">
+    <i class="fas fa-briefcase"></i> Work <span>Experience</span>
+  </h2>
+
+  <div class="timeline">
+
+    <!-- EGF -->
+    <div class="timeline-item right">
+      <div class="timeline-dot">
+        <i class="fas fa-briefcase"></i>
+      </div>
+      <div class="timeline-content">
+        <h3>E-Gaming Federation (EGF)</h3>
+        <h4>Cyber Security Analyst</h4>
+        <span>Jan 2025 – July 2025</span>
+      </div>
+    </div>
+
+    <!-- SOEBIT -->
+    <div class="timeline-item left">
+      <div class="timeline-dot">
+        <i class="fas fa-briefcase"></i>
+      </div>
+      <div class="timeline-content">
+        <h3>SOEBIT Cybersecurity – Netherlands</h3>
+        <h4>Junior Cyber Security Engineer & SOC L1 (Intern)</h4>
+        <span>May 2024 – July 2024</span>
+      </div>
+    </div>
+
+    <!-- Internship Studios -->
+    <div class="timeline-item right">
+      <div class="timeline-dot">
+        <i class="fas fa-briefcase"></i>
+      </div>
+      <div class="timeline-content">
+        <h3>Internship Studios</h3>
+        <h4>Ethical Hacking Intern</h4>
+        <span>Mar 2024 – May 2024</span>
+      </div>
+    </div>
+
+    <!-- Navodita -->
+    <div class="timeline-item left">
+      <div class="timeline-dot">
+        <i class="fas fa-briefcase"></i>
+      </div>
+      <div class="timeline-content">
+        <h3>Navodita Infotech</h3>
+        <h4>Cyber Security Intern</h4>
+        <span>Feb 2024 – Mar 2024</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- EXPERIENCE SECTION END -->
+
+<!-- contact section starts -->
+<section class="contact" id="contact">
+  
+  <h2 class="heading"><i class="fas fa-headset"></i> Get in <span>Touch</span></h2>
+
+  <div class="container">
+    <div class="content">
+      <div class="image-box">
+        <img draggable="false" src="./assets/images/contact1.png" alt="">
+      </div>
+    <form id="contact-form">
+      
+      <div class="form-group">
+        <div class="field">
+          <input type="text" name="name" placeholder="Name" required>
+          <i class='fas fa-user'></i>
+        </div>
+        <div class="field">
+          <input type="text" name="email" placeholder="Email" required>
+          <i class='fas fa-envelope'></i>
+        </div>
+        <div class="field">
+          <input type="text" name="phone" placeholder="Phone">
+          <i class='fas fa-phone-alt'></i>
+        </div>
+        <div class="message">
+        <textarea placeholder="Message" name="message" required></textarea>
+        <i class="fas fa-comment-dots"></i>
+        </div>
+        </div>
+      <div class="button-area">
+        <button type="submit">
+          Submit <i class="fa fa-paper-plane"></i></button>
+      </div>
+    </form>
+  </div>
+  </div>
+</section>
+<!-- contact section ends -->
+
+
+<!-- footer section starts -->
+<footer class="footer">
+
+  <div class="footer-wrap">
+
+    <!-- About -->
+    <div class="footer-col">
+      <h3>Anil Kumar</h3>
+      <p>
+        Cyber Security Enthusiast with hands-on experience in Cyber Security,SOC,
+         and Incident Response, .
+      </p>
+    </div>
+
+    <!-- Links -->
+    <div class="footer-col">
+      <h3>Quick Links</h3>
+      <ul class="footer-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact -->
+    <div class="footer-col">
+      <h3>Contact</h3>
+      <p><i class="fas fa-phone"></i> +91 8008423720</p>
+      <p><i class="fas fa-envelope"></i> nenavathanilkumar8@gmail.com</p>
+      <p><i class="fas fa-map-marker-alt"></i> Gandhinagar, Gujarat , India</p>
+
+      <div class="footer-socials">
+        <a href="https://www.linkedin.com/in/anil-kumar-n-316692233/" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://github.com/anilkumar118" target="_blank"><i class="fab fa-github"></i></a>
+        <a href="mailto:nenavathanilkumar8@gmail.com"><i class="fas fa-envelope"></i></a>
+        <a href="https://x.com/NenavathAnilKu8" target="_blank"><i class="fab fa-twitter"></i></a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    Designed with <span>❤</span> by <strong>Anil Kumar</strong>
+  </div>
+
+</footer>
+<!-- footer section ends -->
+
+
+<!-- scroll top btn -->
+<a href="#home" aria-label="ScrollTop" class="fas fa-angle-up" id="scroll-top"></a>
+<!-- scroll back to top -->
+
+
+<!-- ==== ALL MAJOR JAVASCRIPT CDNS STARTS ==== -->
+<!-- jquery cdn -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js" integrity="sha512-894YE6QWD5I59HgZOGReFYm4dnWc1Qt5NtvYSaNcOP+u1T9qYdvdihz0PPSiiqn/+/3e7Jo4EaG7TubfWGUrMQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+<!-- typed.js cdn -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.0.5/typed.min.js" integrity="sha512-1KbKusm/hAtkX5FScVR5G36wodIMnVd/aP04af06iyQTkD17szAMGNmxfNH+tEuFp3Og/P5G32L1qEC47CZbUQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+<!-- particle.js links -->
+<script src="./assets/js/particles.min.js"></script>
+<script src="./assets/js/app.js"></script>
+
+<!-- vanilla tilt.js links -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.0/vanilla-tilt.min.js" integrity="sha512-SttpKhJqONuBVxbRcuH0wezjuX+BoFoli0yPsnrAADcHsQMW8rkR84ItFHGIkPvhnlRnE2FaifDOUw+EltbuHg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+<!-- scroll reveal anim -->
+<script src="https://unpkg.com/scrollreveal"></script>
+
+<script
+      type="text/javascript"
+      src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"
+    ></script>
+
+<!-- ==== ALL MAJOR JAVASCRIPT CDNS ENDS ==== -->
+
+<script src="./assets/js/script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,100 @@
+[
+  {
+    "name": "Python",
+    "icon": "https://img.icons8.com/color/96/python--v1.png",
+    "category": "core"
+  },
+  {
+    "name": "C",
+    "icon": "https://img.icons8.com/color/96/c-programming.png",
+    "category": "core"
+  },
+  {
+    "name": "C++",
+    "icon": "https://img.icons8.com/color/96/c-plus-plus-logo.png",
+    "category": "core"
+  },
+  {
+    "name": "Java",
+    "icon": "https://img.icons8.com/color/96/java-coffee-cup-logo.png",
+    "category": "core"
+  },
+  {
+    "name": "HTML",
+    "icon": "https://img.icons8.com/color/96/html-5.png",
+    "category": "core"
+  },
+  {
+    "name": "CSS",
+    "icon": "https://img.icons8.com/color/96/css3.png",
+    "category": "core"
+  },
+  {
+    "name": "JavaScript",
+    "icon": "https://img.icons8.com/color/96/javascript--v1.png",
+    "category": "core"
+  },
+
+  {
+    "name": "Splunk (SIEM)",
+    "icon": "https://img.icons8.com/color/96/splunk.png",
+    "category": "security"
+  },
+  {
+    "name": "Wireshark",
+    "icon": "https://img.icons8.com/color/96/wireshark.png",
+    "category": "security"
+  },
+  {
+    "name": "SQL Injection",
+    "icon": "https://img.icons8.com/external-flaticons-flat-flat-icons/96/external-sql-database-computer-programming-flaticons-flat-flat-icons.png",
+    "category": "security"
+  },
+  {
+    "name": "Power BI",
+    "icon": "https://img.icons8.com/color/96/power-bi.png",
+    "category": "security"
+  },
+
+  {
+    "name": "Linux",
+    "icon": "https://img.icons8.com/color/96/linux.png",
+    "category": "systems"
+  },
+  {
+    "name": "Windows",
+    "icon": "https://img.icons8.com/color/96/windows-10.png",
+    "category": "systems"
+  },
+  {
+    "name": "MySQL",
+    "icon": "https://img.icons8.com/color/96/mysql-logo.png",
+    "category": "systems"
+  },
+  {
+    "name": "MongoDB",
+    "icon": "https://img.icons8.com/color/96/mongodb.png",
+    "category": "systems"
+  },
+  {
+    "name": "NoSQL",
+    "icon": "https://img.icons8.com/fluency/96/database.png",
+    "category": "systems"
+  },
+
+  {
+    "name": "Jupyter Notebook",
+    "icon": "https://img.icons8.com/fluency/96/jupyter.png",
+    "category": "tools"
+  },
+  {
+    "name": "MATLAB",
+    "icon": "https://img.icons8.com/color/96/matlab.png",
+    "category": "tools"
+  },
+  {
+    "name": "Orange",
+    "icon": "https://img.icons8.com/color/96/artificial-intelligence.png",
+    "category": "tools"
+  }
+]
