@@ -1112,6 +1112,182 @@ header .navbar ul li a:hover {
 /* experience media queries ends */
 /* experience section ends */
 
+/* =========================
+   CERTIFICATIONS SECTION
+========================= */
+
+#certifications {
+  background: #ffffff;
+  padding: 60px 20px;
+}
+
+/* Main Heading */
+#certifications .heading {
+  text-align: center;
+  font-size: 3.6rem;
+  font-weight: 900;
+  color: #0f172a;
+}
+
+#certifications .heading span {
+  color: #7c3aed;
+}
+
+/* Sub Titles */
+#certifications .sub-title {
+  text-align: center;
+  font-size: 2.4rem;
+  font-weight: 800;
+  margin: 50px 0 30px;
+  color: #0f172a;
+}
+
+#certifications .sub-title span {
+  color: #7c3aed;
+}
+
+/* =========================
+   GRID
+========================= */
+
+.certifications-list {
+  max-width: 1100px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 30px;
+}
+
+/* =========================
+   CARD
+========================= */
+
+.certification {
+  position: relative;
+  background: #f6f7f9;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
+  transition: all 0.35s ease;
+}
+
+.certification img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.6s ease;
+}
+
+/* Hover lift */
+.certification:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 25px 45px rgba(124, 58, 237, 0.25);
+}
+
+.certification:hover img {
+  transform: scale(1.12);
+}
+
+/* =========================
+   OVERLAY (READABLE ON ANY IMAGE)
+========================= */
+
+.cert-layer {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(15, 23, 42, 0.96),
+    rgba(15, 23, 42, 0.65)
+  );
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 26px;
+  opacity: 0;
+  transition: all 0.35s ease;
+}
+
+.certification:hover .cert-layer {
+  opacity: 1;
+}
+
+/* =========================
+   TEXT (FIXED READABILITY)
+========================= */
+
+.cert-layer h3 {
+  font-size: 1.85rem;
+  font-weight: 700;
+  color: #f8fafc; /* soft white */
+  margin-bottom: 10px;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.7);
+}
+
+.cert-layer p {
+  font-size: 1.45rem;
+  color: #e5e7eb; /* light gray */
+  margin-bottom: 16px;
+  line-height: 1.6;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.6);
+}
+
+/* =========================
+   ICON BUTTON (VISIBLE)
+========================= */
+
+.cert-layer a {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: #ffffff;
+  color: #7c3aed;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.4);
+}
+
+/* Force icon visibility */
+.cert-layer a i {
+  font-size: 22px;
+  color: inherit;
+}
+
+.cert-layer a:hover {
+  background: #7c3aed;
+  color: #ffffff;
+  transform: scale(1.12);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+  #certifications .heading {
+    font-size: 2.6rem;
+  }
+
+  #certifications .sub-title {
+    font-size: 2rem;
+  }
+
+  .cert-layer h3 {
+    font-size: 1.6rem;
+  }
+
+  .cert-layer p {
+    font-size: 1.35rem;
+  }
+}
+
 /* contact section starts */
 .contact {
   background: #e5ecfb;
